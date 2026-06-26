@@ -18,3 +18,21 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+Integrate EmailJS properly in my Flutter app.
+ 
+Requirements:
+- Add required dependencies
+- Create a separate EmailService class
+- Configure EmailJS using Service ID, Template ID, and Public Key
+- Use HTTP POST API for sending emails
+- Match template variables exactly:
+  - {{name}}
+  - {{email}}
+  - {{message}}
+- Create TextEditingControllers for name, email, and message
+- Add form validation
+- Add a Send button that triggers email sending
+- Show loading indicator while sending
+- Show success/error Snackbar messages
+- Keep API keys in .env instead of hardcoding
+- Use clean folder structure and production-ready code
